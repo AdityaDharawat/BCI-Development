@@ -5307,3 +5307,12 @@ Data preparation remains a critical step before model development.
 Studied evaluation protocols commonly applied to CNN training stability and overfitting on small MRI datasets.
 Cross-validation strategies vary substantially between studies.
 
+
+
+---
+
+### Daily Update (2026-12-01 01:31:33 IST)
+
+Compared feature extraction pipelines used in CNN ensemble methods for brain tumor detection.
+Some methods prioritize interpretability over predictive performance.
+
