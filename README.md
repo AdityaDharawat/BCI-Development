@@ -5343,3 +5343,12 @@ Artifact management continues to be discussed extensively in literature.
 Reviewed recent benchmark studies connected to squeeze-and-excitation blocks in EfficientNet.
 Cross-dataset evaluation is frequently used to assess robustness.
 
+
+
+---
+
+### Daily Update (2026-12-03 01:44:59 IST)
+
+Compared recent architectures applied to texture feature learning using CNNs for brain MRI.
+Model complexity does not always translate to better performance.
+
