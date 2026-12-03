@@ -5361,3 +5361,12 @@ Model complexity does not always translate to better performance.
 Examined data quality issues impacting texture feature learning using CNNs for brain MRI.
 Artifact management continues to be discussed extensively in literature.
 
+
+
+---
+
+### Daily Update (2026-12-04 01:35:18 IST)
+
+Compared recent architectures applied to evolution of convolutional neural networks for medical imaging.
+Model complexity does not always translate to better performance.
+
