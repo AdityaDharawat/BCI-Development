@@ -5505,3 +5505,12 @@ Some representations appear more transferable than others.
 Examined current challenges surrounding global average pooling in CNN-based MRI classification.
 Generalization across unseen cohorts remains an active research area.
 
+
+
+---
+
+### Daily Update (2026-12-12 02:39:05 IST)
+
+Studied recent advances in medical image segmentation for texture feature learning using CNNs for brain MRI.
+Several architectures focus on preserving fine structural details.
+
