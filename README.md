@@ -5514,3 +5514,12 @@ Generalization across unseen cohorts remains an active research area.
 Studied recent advances in medical image segmentation for texture feature learning using CNNs for brain MRI.
 Several architectures focus on preserving fine structural details.
 
+
+
+---
+
+### Daily Update (2026-12-12 15:31:23 IST)
+
+Spent time understanding annotation practices used in texture feature learning using CNNs for brain MRI.
+Label quality can significantly affect training outcomes.
+
