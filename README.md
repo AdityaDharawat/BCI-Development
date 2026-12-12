@@ -5523,3 +5523,12 @@ Several architectures focus on preserving fine structural details.
 Spent time understanding annotation practices used in texture feature learning using CNNs for brain MRI.
 Label quality can significantly affect training outcomes.
 
+
+
+---
+
+### Daily Update (2026-12-13 01:15:33 IST)
+
+Spent time investigating challenges related to hierarchical feature learning in CNNs for MRI.
+Differences in MRI acquisition protocols appear to affect downstream results.
+
