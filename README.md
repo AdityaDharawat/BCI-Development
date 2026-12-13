@@ -5532,3 +5532,12 @@ Label quality can significantly affect training outcomes.
 Spent time investigating challenges related to hierarchical feature learning in CNNs for MRI.
 Differences in MRI acquisition protocols appear to affect downstream results.
 
+
+
+---
+
+### Daily Update (2026-12-13 10:34:40 IST)
+
+Read multiple research papers connected to residual blocks and skip connections in ResNet.
+Many approaches rely heavily on robust preprocessing before classification.
+
