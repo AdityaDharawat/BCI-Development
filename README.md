@@ -5541,3 +5541,12 @@ Differences in MRI acquisition protocols appear to affect downstream results.
 Read multiple research papers connected to residual blocks and skip connections in ResNet.
 Many approaches rely heavily on robust preprocessing before classification.
 
+
+
+---
+
+### Daily Update (2026-12-13 13:23:53 IST)
+
+Explored cross-cohort evaluation strategies related to ResNet-18 vs ResNet-34 for MRI classification.
+External validation is frequently highlighted as best practice.
+
