@@ -5586,3 +5586,12 @@ Some methods prioritize interpretability over predictive performance.
 Compared traditional machine learning and deep learning methods for EfficientNet-B0 to B7 architecture comparison.
 Performance differences often depend on dataset size and quality.
 
+
+
+---
+
+### Daily Update (2026-12-16 03:43:48 IST)
+
+Examined data quality issues impacting ResNet depth and its effect on MRI classification.
+Artifact management continues to be discussed extensively in literature.
+
