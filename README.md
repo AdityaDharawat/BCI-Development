@@ -5577,3 +5577,12 @@ Boundary precision appears important for downstream analysis.
 Compared feature extraction pipelines used in CNN depth and its effect on brain tumor classification.
 Some methods prioritize interpretability over predictive performance.
 
+
+
+---
+
+### Daily Update (2026-12-15 20:05:20 IST)
+
+Compared traditional machine learning and deep learning methods for EfficientNet-B0 to B7 architecture comparison.
+Performance differences often depend on dataset size and quality.
+
