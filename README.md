@@ -5568,3 +5568,12 @@ Many approaches rely heavily on robust preprocessing before classification.
 Analyzed segmentation outputs associated with global average pooling in CNN-based MRI classification.
 Boundary precision appears important for downstream analysis.
 
+
+
+---
+
+### Daily Update (2026-12-15 11:31:02 IST)
+
+Compared feature extraction pipelines used in CNN depth and its effect on brain tumor classification.
+Some methods prioritize interpretability over predictive performance.
+
