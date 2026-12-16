@@ -5595,3 +5595,12 @@ Performance differences often depend on dataset size and quality.
 Examined data quality issues impacting ResNet depth and its effect on MRI classification.
 Artifact management continues to be discussed extensively in literature.
 
+
+
+---
+
+### Daily Update (2026-12-16 14:23:51 IST)
+
+Investigated data augmentation practices used in ResNet-18 vs ResNet-34 for MRI classification.
+Several studies report improvements when training diversity is increased.
+
