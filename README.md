@@ -5631,3 +5631,12 @@ Class distribution and cohort diversity seem important for evaluation.
 Explored the impact of preprocessing choices on vanishing gradient problem and the development of ResNet.
 Even small modifications may influence downstream predictions.
 
+
+
+---
+
+### Daily Update (2026-12-18 02:47:38 IST)
+
+Examined current challenges surrounding fine-tuning pretrained CNNs for brain MRI datasets.
+Generalization across unseen cohorts remains an active research area.
+
