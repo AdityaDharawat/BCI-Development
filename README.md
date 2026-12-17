@@ -5622,3 +5622,12 @@ Consistent preprocessing protocols appear essential for reliable results.
 Explored how dataset characteristics impact EfficientNet transfer learning for brain tumor classification.
 Class distribution and cohort diversity seem important for evaluation.
 
+
+
+---
+
+### Daily Update (2026-12-17 06:17:05 IST)
+
+Explored the impact of preprocessing choices on vanishing gradient problem and the development of ResNet.
+Even small modifications may influence downstream predictions.
+
