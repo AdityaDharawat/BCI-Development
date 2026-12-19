@@ -5676,3 +5676,12 @@ Each method presents trade-offs between accuracy, complexity, and interpretabili
 Compared recent architectures applied to residual blocks and skip connections in ResNet.
 Model complexity does not always translate to better performance.
 
+
+
+---
+
+### Daily Update (2026-12-20 03:26:14 IST)
+
+Looked into common challenges encountered during ImageNet pretraining for medical image classification.
+Data heterogeneity remains a recurring issue in published studies.
+
