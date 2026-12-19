@@ -5667,3 +5667,12 @@ Scanner settings and acquisition parameters remain influential factors.
 Compared several techniques used in studies of CNN architectural components.
 Each method presents trade-offs between accuracy, complexity, and interpretability.
 
+
+
+---
+
+### Daily Update (2026-12-19 23:38:37 IST)
+
+Compared recent architectures applied to residual blocks and skip connections in ResNet.
+Model complexity does not always translate to better performance.
+
