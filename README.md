@@ -5703,3 +5703,12 @@ Standard workflows may improve reproducibility.
 Analyzed feature extraction strategies used for CNN model interpretability using Grad-CAM.
 Certain image-derived features appear more robust across datasets.
 
+
+
+---
+
+### Daily Update (2026-12-22 00:39:51 IST)
+
+Read about explainability techniques associated with dropout and regularization in CNN tumor classification.
+Understanding model decisions remains important for medical applications.
+
