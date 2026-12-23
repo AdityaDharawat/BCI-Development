@@ -5748,3 +5748,12 @@ Class distribution and cohort diversity seem important for evaluation.
 Reviewed research focused on clinical translation of ResNet-50 architecture for brain tumor classification.
 Interpretability and reliability remain major considerations.
 
+
+
+---
+
+### Daily Update (2026-12-24 03:54:35 IST)
+
+Compared several techniques used in shallow vs deep CNN architectures for MRI classification.
+Each method presents trade-offs between accuracy, complexity, and interpretability.
+
