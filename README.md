@@ -5757,3 +5757,12 @@ Interpretability and reliability remain major considerations.
 Compared several techniques used in shallow vs deep CNN architectures for MRI classification.
 Each method presents trade-offs between accuracy, complexity, and interpretability.
 
+
+
+---
+
+### Daily Update (2026-12-24 05:10:47 IST)
+
+Reviewed examples of clinical applications involving ResNet depth and its effect on MRI classification.
+Practical deployment often requires extensive validation across cohorts.
+
