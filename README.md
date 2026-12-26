@@ -5784,3 +5784,12 @@ Many studies focus on improving robustness across institutions.
 Examined feature stability across multiple cohorts in hierarchical feature learning in CNNs for MRI.
 Some representations appear more transferable than others.
 
+
+
+---
+
+### Daily Update (2026-12-27 04:09:01 IST)
+
+Explored methods for reducing preprocessing variability in CNN training stability and overfitting on small MRI datasets.
+Standard workflows may improve reproducibility.
+
