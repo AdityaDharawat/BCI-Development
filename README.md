@@ -5793,3 +5793,12 @@ Some representations appear more transferable than others.
 Explored methods for reducing preprocessing variability in CNN training stability and overfitting on small MRI datasets.
 Standard workflows may improve reproducibility.
 
+
+
+---
+
+### Daily Update (2026-12-28 04:18:00 IST)
+
+Spent time understanding annotation practices used in ResNet architecture and residual learning.
+Label quality can significantly affect training outcomes.
+
