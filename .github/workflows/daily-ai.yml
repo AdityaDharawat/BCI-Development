@@ -5,7 +5,7 @@ env:
 
 on:
   schedule:
-# 6:00 AM IST (00:30 UTC). GitHub delays scheduled runs by hours;
+    # 6:00 AM IST (00:30 UTC). GitHub delays scheduled runs by hours;
     # this start time keeps the commit on the same calendar date in
     # both IST and UTC (GitHub's contribution graph counts UTC days),
     # so the contribution streak cannot break from a delay crossing
