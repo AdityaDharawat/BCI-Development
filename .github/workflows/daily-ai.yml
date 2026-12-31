@@ -5,8 +5,12 @@ env:
 
 on:
   schedule:
-    # 12:30 AM IST
-    - cron: '0 19 * * *'
+# 6:00 AM IST (00:30 UTC). GitHub delays scheduled runs by hours;
+    # this start time keeps the commit on the same calendar date in
+    # both IST and UTC (GitHub's contribution graph counts UTC days),
+    # so the contribution streak cannot break from a delay crossing
+    # midnight UTC.
+    - cron: '30 0 * * *'
 
   workflow_dispatch:
 
